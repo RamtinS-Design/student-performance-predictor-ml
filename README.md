@@ -40,3 +40,6 @@ Random Forest leads on accuracy, precision, and F1. Logistic Regression posts th
 - 395 students total, with a 79-student test split, is small enough that a different random split could shuffle the model rankings.
 - Worth trying: k-fold cross-validation for steadier estimates, `GridSearchCV` for real hyperparameter tuning, combining with the Portuguese-course dataset (`student-por.csv`) for more data, a `G1`→`G2` trend feature, and boosting methods like XGBoost or LightGBM.
 
+## Author
+
+Made by (RamtinS-Design)
